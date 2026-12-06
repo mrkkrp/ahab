@@ -1,5 +1,8 @@
 # Ahab
 
+[![License MIT](https://img.shields.io/badge/license-MIT-brightgreen.svg)](https://opensource.org/licenses/MIT)
+[![BCR](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbazelbuild%2Fbazel-central-registry%2Fmain%2Fmodules%2Fahab%2Fmetadata.json&query=%24.versions%5B-1%3A%5D&label=BCR)](https://registry.bazel.build/modules/ahab)
+
 * [Quickstart](#quickstart)
   * [Recording what you find](#recording-what-you-find)
   * [The macros](#the-macros)
